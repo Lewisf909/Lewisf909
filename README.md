@@ -55,6 +55,8 @@ My projects follow a structured development process:
 5. Testing and debugging
 6. Evaluation and documentation
 
+These development processes won't apply to certain thing but I will declare them so.
+
 ## Generative AI Transparency
 
 I use generative AI as a learning resource, technical reviewer and development assistant.
