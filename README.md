@@ -2,6 +2,8 @@
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
+![CSS](https://img.shields.io/badge/-CSS-000?logo=CSS&logoColor=white)
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
