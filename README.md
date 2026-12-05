@@ -55,7 +55,7 @@ My projects follow a structured development process:
 5. Testing and debugging
 6. Evaluation and documentation
 
-These development processes won't apply to certain thing but I will declare them so.
+These development processes won't apply to certain things but I will declare them so.
 
 ## Generative AI Transparency
 
